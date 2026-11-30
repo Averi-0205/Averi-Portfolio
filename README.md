@@ -13,6 +13,10 @@ pnpm preview --port 5173
 
 打开 http://127.0.0.1:5173/ 。
 
+公开站点：https://averi-0205.github.io/Averi-Portfolio/
+
+GitHub Pages 使用 `main` 分支的 `docs/` 目录。
+
 当前环境没有可执行的 npm，因此依赖使用 pnpm 安装。若本机已安装 npm，也可以使用 `npm ci`、`npm test` 和 `npm run build`。
 
 ## 修改内容
