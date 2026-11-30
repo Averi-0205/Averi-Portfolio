@@ -240,31 +240,31 @@
           "features": [
             {
               "title": "法务驾驶舱",
-              "image": "/assets/legal-01-dashboard.png",
+              "image": "assets/legal-01-dashboard.png",
               "alt": "法务管理系统驾驶舱",
               "text": "集中呈现待办、消息、案件状态与费用结构。团队可以在同一视图确认优先级、任务状态和风险分布，减少跨模块查找。"
             },
             {
               "title": "日历看板",
-              "image": "/assets/legal-02-calendar.png",
+              "image": "assets/legal-02-calendar.png",
               "alt": "法务管理系统待办日历看板",
               "text": "以待办事项为主线，按日期组织任务、完成与逾期状态，并为具体日期补充待办内容，适合周期性检查和进度追踪。"
             },
             {
               "title": "项目材料与云端共享",
-              "image": "/assets/legal-03-materials.png",
+              "image": "assets/legal-03-materials.png",
               "alt": "法务管理系统项目材料上传界面",
               "text": "支持多格式材料上传、预览、下载与云端共享，把合同、通知和项目文件沉淀在对应业务记录中。文件名等敏感信息已隐藏。"
             },
             {
               "title": "诉讼案件总览",
-              "image": "/assets/legal-04-litigation.png",
+              "image": "assets/legal-04-litigation.png",
               "alt": "法务管理系统诉讼案件总览",
               "text": "统一记录案件、法院、我方角色与审理阶段，并配套案件日历、期限计算和复盘统计。案件名称与争议金额等信息已隐藏。"
             },
             {
               "title": "角色权限管理",
-              "image": "/assets/legal-05-permissions.png",
+              "image": "assets/legal-05-permissions.png",
               "alt": "法务管理系统角色权限管理",
               "text": "管理员、法务主管与法务专员按角色分工，任务下发、成果确认和异常登记具有明确权限边界，适合多角色协同。"
             }
@@ -286,31 +286,31 @@
           "features": [
             {
               "title": "每日任务与专注计时",
-              "image": "/assets/ielts-01-dashboard.png",
+              "image": "assets/ielts-01-dashboard.png",
               "alt": "雅思冲刺系统每日任务与专注计时",
               "text": "把词汇、听力、口语、写作和阅读任务拆进每日清单，并用 25 分钟专注计时和连续打卡建立稳定执行节奏。"
             },
             {
               "title": "口语随机抽题与 AI 反馈",
-              "image": "/assets/ielts-02-speaking.png",
+              "image": "assets/ielts-02-speaking.png",
               "alt": "雅思冲刺系统口语 AI 分析",
               "text": "内置 Part 1 高频题，支持 60 秒录音与回听，并从答题框架、常见失分点和表达问题三个层面给出 AI 分析。"
             },
             {
               "title": "学习数据分析",
-              "image": "/assets/ielts-03-analytics.png",
+              "image": "assets/ielts-03-analytics.png",
               "alt": "雅思冲刺系统学习数据分析",
               "text": "统计打卡、学习时长、完成任务和作文数量，并展示 14 天学习趋势与听说读写词汇时间分布，帮助调整投入比例。"
             },
             {
               "title": "词书与记忆队列",
-              "image": "/assets/ielts-04-vocabulary.png",
+              "image": "assets/ielts-04-vocabulary.png",
               "alt": "雅思冲刺系统词书与记忆队列",
               "text": "支持多本词书切换、自定义词表导入和间隔复习，以词量、今日新词、到期复习和已掌握数量呈现学习进度。"
             },
             {
               "title": "剑雅真题与音频复盘",
-              "image": "/assets/ielts-05-cambridge.png",
+              "image": "assets/ielts-05-cambridge.png",
               "alt": "雅思冲刺系统剑雅真题练习",
               "text": "按剑雅册数、Test 和 Section 组织听力音频，并记录日期、时长、分数和复盘，练习结果会汇入数据看板。"
             }
